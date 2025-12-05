@@ -1,0 +1,7 @@
+# Requirements for Lambda function
+# No additional requirements needed as boto3 is included in AWS Lambda runtime
+# This file is for local testing
+
+boto3>=1.26.0
+pytest>=7.0.0
+moto>=4.0.0
